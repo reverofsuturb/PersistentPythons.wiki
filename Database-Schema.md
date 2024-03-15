@@ -14,7 +14,6 @@
 | last_name   | varchar   | not null              |
 | email       | varchar   | not null, unique      |
 | password    | varchar   | not null              |
-| role        | varchar   | not null              |
 | created_at  | datetime  | not null              |
 
 ## `boards`
